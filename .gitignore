@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+.venv/
+
+# Database and local data
+chroma_db/
+data/
+parsed_output/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables (sensitive)
+.env
+
+# IDE folders
+.idea/
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
